@@ -1,0 +1,17 @@
+{
+    "name": "lekhanath/workshop8",
+    "autoload": {
+        "psr-4": {
+            "Lekhanath\\Workshop8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Aleena",
+            "email": "aleenaneupane510@gmail.com"
+        }
+    ],
+    "require": {
+        "jenssegers/blade": "^1.4"
+    }
+}
