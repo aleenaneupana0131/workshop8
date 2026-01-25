@@ -33,7 +33,6 @@ function handleEmployeeRequest() {
         return ['view' => 'employee.create'];
     }
 
-    // Default action
     return [
         'view' => 'employee.index',
         'employees' => getAllEmployees()

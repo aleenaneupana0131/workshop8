@@ -1,6 +1,6 @@
 <?php
 $host = 'localhost';
-$db   = 'school_db'; // Ensure this DB exists in phpMyAdmin
+$db = 'school_db'; // Ensure this database exists in your phpMyAdmin
 $user = 'root';
 $pass = '';
 
@@ -9,16 +9,19 @@ try {
         "mysql:host=$host;dbname=$db;charset=utf8",
         $user,
         $pass,
-        [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+        [
+            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION
+        ]
     );
 
-    // Auto-create table if it doesn't exist
+    // SQL code added here to ensure the table is created
     $sql = "CREATE TABLE IF NOT EXISTS employees (
         id INT AUTO_INCREMENT PRIMARY KEY,
         name VARCHAR(100),
         title VARCHAR(100),
-        skills TEXT
+        skills TEXT 
     )";
+    
     $pdo->exec($sql);
 
 } catch (PDOException $e) {

@@ -1,7 +1,5 @@
 @extends('layout')
-
-@section('title', 'Create Employee')
-
+@section('title','Create Employee')
 @section('content')
 <form method="post" action="index.php?action=store">
     <input name="name" placeholder="Name" required><br><br>

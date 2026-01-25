@@ -12,6 +12,9 @@
         }
     ],
     "require": {
-        "jenssegers/blade": "^1.4"
+        "jenssegers/blade": "1.4.0"
+    },
+    "config": {
+        "platform-check": false
     }
 }
